@@ -1,0 +1,5 @@
+﻿"id","title","symptom","component","root_cause","scenario","status","severity","source_platform","source_url","captured_at","related_pattern"
+"OH-GRAPH-2026-0001","FindScreenId 调用造成不必要的功耗负载","power-regression","render-service","redundant-render-call","foreground","resolved","unknown","AtomGit","https://atomgit.com/openharmony/graphic_graphic_2d/issues/25990","2026-12-02","vsync-storm"
+"OH-GRAPH-2026-0002","功耗兜底方案失效问题修复","power-regression","system","power-fallback-broken","background","resolved","unknown","Gitee","https://gitee.com/openharmony/graphic_graphic_2d/pulls/22400","2026-12-02",""
+"OH-GRAPH-2026-0003","修复腾讯视频功耗劣化","video-drain","video","power-regression","video","resolved","unknown","Gitee","https://gitee.com/openharmony/graphic_graphic_2d/pulls/25239","2026-12-02",""
+"OH-GRAPH-2026-0004","东湖图层走 GPU 导致其他图层连坐","foreground-drain","hwc","hwc-fallback","multi-layer","unknown","unknown","Gitee","https://gitee.com/openharmony/graphic_graphic_2d/issues/ICVBHH","2026-12-02","hwc-fallback"
